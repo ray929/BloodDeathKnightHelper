@@ -20,7 +20,8 @@ ignore:
   - README.md
   - docs
   - tests
-  # 本地打包脚本与它的产物（见 package.cmd）
+  # 本地打包 / 部署脚本与它们的产物（见 package.cmd / deploy.cmd）
   - package.cmd
+  - deploy.cmd
   - build
   - '*.zip'
